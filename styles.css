@@ -180,6 +180,12 @@ h1 {
   line-height: 1.7;
 }
 
+.button-group {
+  display: flex;
+  flex-wrap: wrap;
+  gap: 0.75rem;
+}
+
 .button {
   display: inline-flex;
   min-height: 3.4rem;
@@ -363,6 +369,10 @@ h1 {
   margin-bottom: 2rem;
 }
 
+.closing .button-group {
+  justify-content: center;
+}
+
 .site-footer {
   display: grid;
   grid-template-columns: auto 1fr;
@@ -428,6 +438,11 @@ h1 {
 }
 
 @media (max-width: 700px) {
+  .button-group .button {
+    gap: 0.5rem;
+    padding-inline: 0.75rem;
+  }
+
   .site-header {
     flex-wrap: wrap;
     gap: 1rem;
